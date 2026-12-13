@@ -1,0 +1,128 @@
+[
+  {
+    "dataset": "uav75",
+    "comparison": "enhanced minus standard",
+    "mean_seed_f1_difference": 0.1355859160722871,
+    "conditional_bootstrap_ci95": [
+      0.06482490876268823,
+      0.17871719439746472
+    ],
+    "units": 15,
+    "resampling_unit": "image",
+    "bootstrap_seed": 2026,
+    "resamples": 2000,
+    "note": "Exploratory conditional interval;3 seeds held fixed; filename groups are unverified proxies; no multiplicity correction or confirmatory significance claim"
+  },
+  {
+    "dataset": "uav75",
+    "comparison": "enhanced minus separable",
+    "mean_seed_f1_difference": 0.11773029720388956,
+    "conditional_bootstrap_ci95": [
+      0.09743964034374929,
+      0.1413300858030858
+    ],
+    "units": 15,
+    "resampling_unit": "image",
+    "bootstrap_seed": 2026,
+    "resamples": 2000,
+    "note": "Exploratory conditional interval;3 seeds held fixed; filename groups are unverified proxies; no multiplicity correction or confirmatory significance claim"
+  },
+  {
+    "dataset": "uav75",
+    "comparison": "enhanced minus dsu_s16",
+    "mean_seed_f1_difference": -0.10397277998477711,
+    "conditional_bootstrap_ci95": [
+      -0.165809082848336,
+      -0.05542361118288212
+    ],
+    "units": 15,
+    "resampling_unit": "image",
+    "bootstrap_seed": 2026,
+    "resamples": 2000,
+    "note": "Exploratory conditional interval;3 seeds held fixed; filename groups are unverified proxies; no multiplicity correction or confirmatory significance claim"
+  },
+  {
+    "dataset": "deepcrack",
+    "comparison": "enhanced minus standard",
+    "mean_seed_f1_difference": 0.05316032082931502,
+    "conditional_bootstrap_ci95": [
+      0.04053773366521736,
+      0.06765304543947662
+    ],
+    "units": 59,
+    "resampling_unit": "filename group",
+    "bootstrap_seed": 2026,
+    "resamples": 2000,
+    "note": "Exploratory conditional interval;3 seeds held fixed; filename groups are unverified proxies; no multiplicity correction or confirmatory significance claim"
+  },
+  {
+    "dataset": "deepcrack",
+    "comparison": "enhanced minus separable",
+    "mean_seed_f1_difference": 0.014855865244991315,
+    "conditional_bootstrap_ci95": [
+      -0.009800677905042408,
+      0.03580395491405632
+    ],
+    "units": 59,
+    "resampling_unit": "filename group",
+    "bootstrap_seed": 2026,
+    "resamples": 2000,
+    "note": "Exploratory conditional interval;3 seeds held fixed; filename groups are unverified proxies; no multiplicity correction or confirmatory significance claim"
+  },
+  {
+    "dataset": "deepcrack",
+    "comparison": "enhanced minus dsu_s16",
+    "mean_seed_f1_difference": 0.03642942382841787,
+    "conditional_bootstrap_ci95": [
+      0.02366176821216074,
+      0.04856683007021417
+    ],
+    "units": 59,
+    "resampling_unit": "filename group",
+    "bootstrap_seed": 2026,
+    "resamples": 2000,
+    "note": "Exploratory conditional interval;3 seeds held fixed; filename groups are unverified proxies; no multiplicity correction or confirmatory significance claim"
+  },
+  {
+    "dataset": "cfd",
+    "comparison": "enhanced minus standard",
+    "mean_seed_f1_difference": 0.05587735945824226,
+    "conditional_bootstrap_ci95": [
+      0.04202975104899283,
+      0.06942633006402649
+    ],
+    "units": 117,
+    "resampling_unit": "image",
+    "bootstrap_seed": 2026,
+    "resamples": 2000,
+    "note": "Exploratory conditional interval;3 seeds held fixed; filename groups are unverified proxies; no multiplicity correction or confirmatory significance claim"
+  },
+  {
+    "dataset": "cfd",
+    "comparison": "enhanced minus separable",
+    "mean_seed_f1_difference": 0.022870772184649085,
+    "conditional_bootstrap_ci95": [
+      0.01364246094551244,
+      0.031534660713189534
+    ],
+    "units": 117,
+    "resampling_unit": "image",
+    "bootstrap_seed": 2026,
+    "resamples": 2000,
+    "note": "Exploratory conditional interval;3 seeds held fixed; filename groups are unverified proxies; no multiplicity correction or confirmatory significance claim"
+  },
+  {
+    "dataset": "cfd",
+    "comparison": "enhanced minus dsu_s16",
+    "mean_seed_f1_difference": 0.013421137793632501,
+    "conditional_bootstrap_ci95": [
+      0.0064608895213439915,
+      0.020509303255953303
+    ],
+    "units": 117,
+    "resampling_unit": "image",
+    "bootstrap_seed": 2026,
+    "resamples": 2000,
+    "note": "Exploratory conditional interval;3 seeds held fixed; filename groups are unverified proxies; no multiplicity correction or confirmatory significance claim"
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "variant": "standard",
+    "seed": 17,
+    "parameters": 118593,
+    "train_seconds": 203.8072900420084,
+    "best_val_score": 0.5981620759831087,
+    "updates": 1200,
+    "checkpoint_bytes": 482193
+  },
+  {
+    "variant": "standard",
+    "seed": 42,
+    "parameters": 118593,
+    "train_seconds": 201.0154135000048,
+    "best_val_score": 0.5261825038305568,
+    "updates": 1200,
+    "checkpoint_bytes": 482193
+  },
+  {
+    "variant": "standard",
+    "seed": 2026,
+    "parameters": 118593,
+    "train_seconds": 199.52293937499053,
+    "best_val_score": 0.6137754926510168,
+    "updates": 1200,
+    "checkpoint_bytes": 482193
+  },
+  {
+    "variant": "separable",
+    "seed": 17,
+    "parameters": 16956,
+    "train_seconds": 213.46175733399286,
+    "best_val_score": 0.5757152565111099,
+    "updates": 1200,
+    "checkpoint_bytes": 77973
+  },
+  {
+    "variant": "separable",
+    "seed": 42,
+    "parameters": 16956,
+    "train_seconds": 214.7749624579883,
+    "best_val_score": 0.5828603574823401,
+    "updates": 1200,
+    "checkpoint_bytes": 77973
+  },
+  {
+    "variant": "separable",
+    "seed": 2026,
+    "parameters": 16956,
+    "train_seconds": 213.81961433299875,
+    "best_val_score": 0.5773290790661577,
+    "updates": 1200,
+    "checkpoint_bytes": 77973
+  },
+  {
+    "variant": "dsu_s16",
+    "seed": 17,
+    "parameters": 3535554,
+    "train_seconds": 266.8717477080063,
+    "best_val_score": 0.6678429933603064,
+    "updates": 1200,
+    "checkpoint_bytes": 14187948
+  },
+  {
+    "variant": "dsu_s16",
+    "seed": 42,
+    "parameters": 3535554,
+    "train_seconds": 263.70132625001133,
+    "best_val_score": 0.6800453070189343,
+    "updates": 1200,
+    "checkpoint_bytes": 14187948
+  },
+  {
+    "variant": "dsu_s16",
+    "seed": 2026,
+    "parameters": 3535554,
+    "train_seconds": 265.5059517920017,
+    "best_val_score": 0.6658541717955229,
+    "updates": 1200,
+    "checkpoint_bytes": 14187948
+  },
+  {
+    "variant": "enhanced",
+    "seed": 17,
+    "parameters": 120370,
+    "train_seconds": 310.40021900000283,
+    "best_val_score": 0.6582835480022278,
+    "updates": 1200,
+    "checkpoint_bytes": 500215
+  },
+  {
+    "variant": "enhanced",
+    "seed": 42,
+    "parameters": 120370,
+    "train_seconds": 284.6494935419905,
+    "best_val_score": 0.6468259755242198,
+    "updates": 1200,
+    "checkpoint_bytes": 500215
+  },
+  {
+    "variant": "enhanced",
+    "seed": 2026,
+    "parameters": 120370,
+    "train_seconds": 337.34486962499795,
+    "best_val_score": 0.6693719468795911,
+    "updates": 1200,
+    "checkpoint_bytes": 500215
+  }
+]

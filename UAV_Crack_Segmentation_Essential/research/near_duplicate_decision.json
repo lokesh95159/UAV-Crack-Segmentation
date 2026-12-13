@@ -1,0 +1,10 @@
+{
+  "timestamp_utc": "2026-11-20T19:29:20.307146+00:00",
+  "test_inference_started": false,
+  "training_and_validation_rows_changed": false,
+  "removed_test_id": "deepcrack/11216",
+  "training_duplicate_id": "deepcrack/11158",
+  "visual_review": "Same scene and field of view confirmed; image encoding differences only",
+  "original_manifest_sha256": "2cff9d756304acf73fc5d9bf912bf02a1e9a78d4ae529b2f06b9705b084acef7",
+  "final_manifest_sha256": "8dde21b16a34fa88be8763439e6d74b07c45dffc4e16b9d7aab7743837d12ce5"
+}

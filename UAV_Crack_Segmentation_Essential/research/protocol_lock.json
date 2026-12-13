@@ -1,0 +1,14 @@
+{
+  "stage": "final three-seed training, before test inference",
+  "timestamp_utc": "2026-11-20T19:01:01.408973+00:00",
+  "protocol_sha256": "a86983e6029e083885d5f0181a7a8aa048b78f7088c63cf58c32226ae169c3c5",
+  "source_sha256": {
+    "test_protocol.py": "4f521eaf3a008e0f5c4d094bbeb8d466cb7330db4f80bae061d61e2c30ea5305",
+    "models.py": "1e10cefb4b51757b8000a3db1f75ae715b81b21239f2f157b55805a806109708",
+    "prepare_data.py": "909a1bbc78359d183121118331b583162b35afe253fcd9e7061f0ac750e86b36",
+    "acquire_data.py": "f0b133ed431e68078d63ca8ceb4865f92943b35826be3379b19cc249394909d5",
+    "train.py": "b802e9f51dfee202b01d5cd048f5d51de9a6e66ae7d0c277046e2067e5d5ccfe",
+    "infer.py": "1f4ab827e1ed744a62afef70712387de9646b15898a094c6b981a148305f424b",
+    "evaluate.py": "5b1d7b999b09626a8ee37166be45edea94adb1cf994173f0be3d91569197c9bf"
+  }
+}

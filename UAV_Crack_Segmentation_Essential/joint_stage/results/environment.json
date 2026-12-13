@@ -1,0 +1,17 @@
+{
+  "python": "3.11.8",
+  "torch": "2.10.0",
+  "numpy": "1.26.4",
+  "device": "mps",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "config": {
+    "manifest": "outputs/AJCE_Expanded/research/dataset_manifest.json",
+    "output": "outputs/AJCE_Expanded/results",
+    "variants": "standard,separable,dsu_s16,enhanced",
+    "seeds": "17,42,2026",
+    "epochs": 40,
+    "steps": 30,
+    "batch": 4,
+    "crop": 192
+  }
+}

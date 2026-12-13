@@ -1,0 +1,17 @@
+{
+  "stage": "exploratory_UAV_adaptation",
+  "input_mode": "grayscale_luminance_replicated",
+  "epochs": 20,
+  "steps": 15,
+  "updates": 300,
+  "batch": 4,
+  "crop": 192,
+  "lr": 0.0002,
+  "positive_weight": 2,
+  "tversky_fp": 0.7,
+  "tversky_fn": 0.3,
+  "selection": "UAV75 validation only",
+  "joint_stage_test_previously_inspected": true,
+  "torch": "2.10.0",
+  "device": "mps"
+}

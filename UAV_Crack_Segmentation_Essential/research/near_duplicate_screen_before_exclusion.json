@@ -1,0 +1,15 @@
+{
+  "method": "32x32 grayscale LANCZOS thumbnail; top-left8x8 DCT minus DC; threshold median; Hamming<=4; cross-partition or cross-collection pairs only",
+  "candidates": [
+    {
+      "first": "deepcrack/11158",
+      "first_split": "train",
+      "second": "deepcrack/11216",
+      "second_split": "test",
+      "phash_hamming": 0,
+      "thumbnail_correlation": 0.9979937279797843,
+      "thumbnail_mae": 0.369140625
+    }
+  ],
+  "limitations": "A negative screen cannot prove independent structures or exclude partial crops, rotations and local overlap; positive candidates need review before exclusion"
+}

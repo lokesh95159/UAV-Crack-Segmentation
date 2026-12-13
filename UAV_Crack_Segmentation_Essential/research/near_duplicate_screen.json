@@ -1,0 +1,5 @@
+{
+  "method": "32x32 grayscale LANCZOS thumbnail; top-left8x8 DCT minus DC; threshold median; Hamming<=4; cross-partition or cross-collection pairs only",
+  "candidates": [],
+  "limitations": "A negative screen cannot prove independent structures or exclude partial crops, rotations and local overlap; positive candidates need review before exclusion"
+}
